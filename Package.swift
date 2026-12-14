@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "SuperAwesomeAdapter", targets: ["SuperAwesomeAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/superawesome-org/sa-mobile-sdk-ios-spm", exact: "10.2.5"),
+    .package(url: "https://github.com/superawesome-org/sa-mobile-sdk-ios-spm", exact: "10.2.6"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.0.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "SuperAwesomeAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/superawesome-adapter/5.4.0/ISSuperAwesomeAdapter5.4.0.zip",
-      checksum: "cf4ca6afc2298ad8b978161bc3d828183131ecfddec1bd25877c56e96972e304"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/superawesome-adapter/5.5.0/ISSuperAwesomeAdapter5.5.0.zip",
+      checksum: "1b9e74e99010c41adb2a188c2dde7bb064167cdf6024639e412407e2c87f9466"
     )
   ]
 )
